@@ -7,3 +7,13 @@
 **Job #4**: This must be visually attractive on bleeding edge computers, and passably attractive on older machines. This has the potential to act as an incidental demo of our skills, so adding the extra spit and polish matters.
 
 ### If we achieve these goals, we're ready to release (go public with) version one.
+
+
+Other things we'll probably want before going live:
+
+- Google authentication (to provide some protection against outside people messing with our data)
+- The ability to browse the modification history: what changes were made and by who
+
+Nice to haves:
+
+- Animations!
