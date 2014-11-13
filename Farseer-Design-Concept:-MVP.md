@@ -16,4 +16,4 @@ Other things we'll probably want before going live:
 
 Nice to haves:
 
-- Animations! Don't feel bad if you want to focus on 'prettiness' before features at times. Since this is a volunteer project, work on whatever keeps you working.
+- Animations! Don't feel bad if you want to focus on 'prettiness' before features. Since this is a volunteer project, work on whatever keeps you working.
