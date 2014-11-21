@@ -12,3 +12,6 @@ https://armored-farseer.herokuapp.com/
 Continuous integration (Circle CI):
 
 https://circleci.com/gh/robertfmurdock/Farseer
+
+Angular Directory Structure:
+http://scotch.io/tutorials/javascript/angularjs-best-practices-directory-structure
