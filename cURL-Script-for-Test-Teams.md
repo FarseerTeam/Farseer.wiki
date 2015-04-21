@@ -4,12 +4,6 @@ echo TO USE - CHANGE THE SERVER URL AS DESIRED AND COPY/PASTE THE ENTIRE FILE CO
 <br/>
 SET SERVER_URL="http://localhost:9000"<br/>
 <br/>
-echo DELETING OLD TEAMS<br/>
-curl %SERVER_URL%/api/teams -X DELETE<br/>
-<br/>
-echo DELETING OLD PLAYERS<br/>
-curl %SERVER_URL%/api/players -X DELETE<br/>
-<br/>
 echo CREATING TEAMS<br/>
 curl %SERVER_URL%/api/teams -H "Content-Type: application/json" -X POST -d "{\"name\":\"Gryffindor\",\"path\":\"/Gryffindor\"}"<br/>
 curl %SERVER_URL%/api/teams -H "Content-Type: application/json" -X POST -d "{\"name\":\"Ravenclaw\",\"path\":\"/Ravenclaw\"}"<br/>
