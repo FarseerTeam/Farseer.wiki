@@ -6,6 +6,10 @@ If using WebStorm, you are effectively already set up.  Just clone the rep and p
 * ```brew install mongodb``` and then use either the ```launchctl``` (persistent) or one-time loader as show by the brew install.  
 * ```bower install``` to install all of the components in bower.json  
 * ```npm install protractor```  (may be unnecessary ... already in package.json)  
-  * ```./webdriver-manager update --standalone``` to make the selenium standalone server available 
+  * ```./webdriver-manager update --standalone``` to make the selenium standalone server available  
+* To run the tests
+  * run ```./webdriver-manager start``` in the terminal window to start selenium
+  * run ```launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mongodb.plist``` to start mongoDb
+  * run ```grunt``` to build the system and run the tests.
 
 
