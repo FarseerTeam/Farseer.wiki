@@ -7,7 +7,7 @@ If using WebStorm, you are effectively already set up.  Just clone the rep and p
 * ```bower install``` to install all of the components in bower.json  
 * ```npm install protractor```  (may be unnecessary ... already in package.json)  
   * ```./webdriver-manager update --standalone``` to make the selenium standalone server available  
-* To run the tests
+* To validate your installation/setup, go to the terminal window of WebStorm
   * run ```./webdriver-manager start``` in the terminal window to start selenium
   * run ```launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mongodb.plist``` to start mongoDb
   * run ```grunt``` to build the system and run the tests.
