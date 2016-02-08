@@ -6,9 +6,9 @@ If using WebStorm, you are effectively already set up.  Just clone the rep and p
 * ```brew install mongodb``` (you can use either the ```launchctl``` (persistent) or one-time loader as show by the brew install.)  
 * ```bower install``` to install all of the components in bower.json  
 * ```npm install protractor```  (may be unnecessary ... already in package.json)  
-  * ```./webdriver-manager update --standalone``` to make the selenium standalone server available  
+  * from farseer/node_modules/grunt-protractor-runner/node_modules/protractor/selenium run ```./webdriver-manager update --standalone``` to make the selenium standalone server available  
 * To validate your installation/setup, go to the terminal window of WebStorm
-  * from Farseer/node_modules/grunt-protractor-runner/node_modules/protractor/selenium run ```./webdriver-manager start``` in the terminal window to start selenium
+  * run ```./webdriver-manager start``` in the terminal window to start selenium
   * run ```launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mongodb.plist``` to start mongoDb
   * run ```grunt``` to build the system and run the tests.
   * run ```grunt serve``` and use a browser to navigate to "localhost:__*port_number*__" as specified by the output of the command.  Defaults to 9000.  This allows browser-based interaction with your local site.
