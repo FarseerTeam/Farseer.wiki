@@ -3,7 +3,7 @@
 If using WebStorm, you are effectively already set up.  Just clone the rep and pull it locally.
 * Open the terminal window and navigate to your project directory
 * You will need Ruby and Sass. Mac OS X comes with Ruby pre-installed. If you do not have Sass installed, run ```gem install sass```
-* You will also need a Java SDK installed. Download the Java SDK at http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* You will also need a Java SDK installed. If you need a Java SDK, you can download one at http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * Run ```npm install``` to get all of the components listed in package.json
 * ```brew install mongodb``` (you can use either the ```launchctl``` (persistent) or one-time loader as show by the brew install.) 
 * Run ```npm install -g bower``` 
