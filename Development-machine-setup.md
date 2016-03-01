@@ -6,6 +6,8 @@ If using WebStorm, you are effectively already set up.  Just clone the rep and p
 * Open the terminal window and navigate to your project directory
 * You will need Ruby and Sass. Mac OS X comes with Ruby pre-installed. If you do not have Sass installed, run ```gem install sass```
 * You will also need a Java SDK installed. If you need a Java SDK, you can download one at http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* If you do not have Homebrew, run ```/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"```
+* If you do not have node.js, run ```brew install node```
 * Run ```npm install``` to get all of the components listed in package.json
 * ```brew install mongodb``` (you can use either the ```launchctl``` (persistent) or one-time loader as show by the brew install.) 
 * Run ```npm install -g bower``` 
@@ -13,7 +15,8 @@ If using WebStorm, you are effectively already set up.  Just clone the rep and p
 * ```bower install``` to install all of the components in bower.json  
 * ```npm install protractor```  (may be unnecessary ... already in package.json)  
 * from farseer/node_modules/grunt-protractor-runner/node_modules/protractor/bin run ```./webdriver-manager update --standalone``` to make the selenium standalone server available  
-* To validate your installation/setup, go to the terminal window of WebStorm
+
+### Validate your installation/setup, go to the terminal window of WebStorm
 * from farseer/node_modules/grunt-protractor-runner/node_modules/protractor/bin run ```./webdriver-manager start``` in the terminal window to start selenium
 * run ```launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mongodb.plist``` to start mongoDb
 * In a separate terminal window, run ```grunt``` to build the system and run the tests, then run ```grunt serve --force``` 
