@@ -1,6 +1,8 @@
 ### Get set up on GitHub  
 ### WebStorm or your favorite IDE  
+
 If using WebStorm, you are effectively already set up.  Just clone the rep and pull it locally.
+### Get Packages and Tools
 * Open the terminal window and navigate to your project directory
 * You will need Ruby and Sass. Mac OS X comes with Ruby pre-installed. If you do not have Sass installed, run ```gem install sass```
 * You will also need a Java SDK installed. If you need a Java SDK, you can download one at http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
@@ -10,11 +12,11 @@ If using WebStorm, you are effectively already set up.  Just clone the rep and p
 * Run ```npm install -g grunt-cli```  
 * ```bower install``` to install all of the components in bower.json  
 * ```npm install protractor```  (may be unnecessary ... already in package.json)  
-  * from farseer/node_modules/grunt-protractor-runner/node_modules/protractor/bin run ```./webdriver-manager update --standalone``` to make the selenium standalone server available  
+* from farseer/node_modules/grunt-protractor-runner/node_modules/protractor/bin run ```./webdriver-manager update --standalone``` to make the selenium standalone server available  
 * To validate your installation/setup, go to the terminal window of WebStorm
-  * from farseer/node_modules/grunt-protractor-runner/node_modules/protractor/bin run ```./webdriver-manager start``` in the terminal window to start selenium
-  * run ```launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mongodb.plist``` to start mongoDb
-  * run ```grunt``` to build the system and run the tests.
-  * run ```grunt serve --force``` and use a browser to navigate to "localhost:__*port_number*__" as specified by the output of the command.  Defaults to 9000.  This allows browser-based interaction with your local site.
+* from farseer/node_modules/grunt-protractor-runner/node_modules/protractor/bin run ```./webdriver-manager start``` in the terminal window to start selenium
+* run ```launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mongodb.plist``` to start mongoDb
+* In a separate terminal window, run ```grunt``` to build the system and run the tests, then run ```grunt serve --force``` 
+* Use a browser to navigate to "localhost:__*port_number*__" as specified by the output of the command.  Defaults to 9000.  This allows browser-based interaction with your local site.
 
 
